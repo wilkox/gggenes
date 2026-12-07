@@ -3,6 +3,7 @@
 ## Authors
 
 - **David Wilkins**. Author, maintainer.
+  [](https://orcid.org/0000-0002-3385-8981)
 
 - **Zachary Kurtz**. Contributor.
 
