@@ -2,7 +2,8 @@ Package: gggenes
 Title: Draw Gene Arrow Maps in 'ggplot2'
 Version: 0.7.0.9000
 Authors@R: c(
-    person("David", "Wilkins", , "david@wilkox.org", role = c("aut", "cre")),
+    person("David", "Wilkins", , "david@wilkox.org", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-3385-8981")),
     person("Zachary", "Kurtz", , "zdkurtz@gmail.com", role = "ctb")
   )
 Description: A 'ggplot2' extension for drawing gene arrow maps.

@@ -17,11 +17,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: David Wilkins \email{david@wilkox.org}
+\strong{Maintainer}: David Wilkins \email{david@wilkox.org} (\href{https://orcid.org/0000-0002-3385-8981}{ORCID})
 
 Authors:
 \itemize{
-  \item David Wilkins \email{david@wilkox.org}
+  \item David Wilkins \email{david@wilkox.org} (\href{https://orcid.org/0000-0002-3385-8981}{ORCID})
 }
 
 Other contributors:
